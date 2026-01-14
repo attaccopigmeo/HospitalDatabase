@@ -1,0 +1,5 @@
+/Users/camilla/HospitalDatabase/HospitalDatabase/build/CMakeFiles/hospital_crud.dir
+/Users/camilla/HospitalDatabase/HospitalDatabase/build/CMakeFiles/edit_cache.dir
+/Users/camilla/HospitalDatabase/HospitalDatabase/build/CMakeFiles/rebuild_cache.dir
+/Users/camilla/HospitalDatabase/HospitalDatabase/build/CMakeFiles/hospital_crud_autogen_timestamp_deps.dir
+/Users/camilla/HospitalDatabase/HospitalDatabase/build/CMakeFiles/hospital_crud_autogen.dir

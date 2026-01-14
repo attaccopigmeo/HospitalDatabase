@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_hospital_crud_FILE /Users/camilla/HospitalDatabase/HospitalDatabase/build/hospital_crud)
+set(__QT_DEPLOY_TARGET_hospital_crud_TYPE EXECUTABLE)

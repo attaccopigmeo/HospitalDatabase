@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+39317f7053a573e7e8d9c96b53586283 CMakeFiles/hospital_crud_autogen
+a0954aea2f5ddee8eb3e18355f8bd7a2 hospital_crud_autogen/timestamp
